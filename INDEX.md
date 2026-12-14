@@ -6,6 +6,7 @@ Read this file first. Open individual entries only when a topic is relevant.
 ## git
 
 - [git push can land on main with push.default=upstream](entries/git/push-default-upstream-lands-on-main.md) — Bare `git push` on a branch checked out from origin/main can push straight to main
+- [pull.ff=only blocks git pull on a branch with local commits](entries/git/pull-ff-only-blocks-divergent-pull.md) — Global pull.ff=only makes `git pull` fail on a branch with local commits
 
 ## infra
 
